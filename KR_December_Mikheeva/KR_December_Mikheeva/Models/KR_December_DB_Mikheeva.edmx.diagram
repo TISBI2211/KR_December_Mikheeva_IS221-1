@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="1241c06100ce441bbf05f61f0de6fd56" Name="Diagram1">
+        <EntityTypeShape EntityType="KR_December_MikheevaModel.Grades" Width="1.5" PointX="8.25" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="KR_December_MikheevaModel.Groups" Width="1.5" PointX="0.75" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="KR_December_MikheevaModel.GroupSubjects" Width="1.5" PointX="3" PointY="3.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="KR_December_MikheevaModel.Roles" Width="1.5" PointX="1.5" PointY="15.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="KR_December_MikheevaModel.Specialities" Width="1.5" PointX="2.75" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="KR_December_MikheevaModel.Students" Width="1.5" PointX="6" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="KR_December_MikheevaModel.Subjects" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="KR_December_MikheevaModel.sysdiagrams" Width="1.5" PointX="2.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="KR_December_MikheevaModel.Teachers" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="KR_December_MikheevaModel.Users" Width="1.5" PointX="1.5" PointY="12.25" IsExpanded="true" />
+        <AssociationConnector Association="KR_December_MikheevaModel.FK__Grades__idGroupS__59FA5E80" ManuallyRouted="false" />
+        <AssociationConnector Association="KR_December_MikheevaModel.FK__Grades__idStuden__59063A47" ManuallyRouted="false" />
+        <AssociationConnector Association="KR_December_MikheevaModel.FK__Grades__UpdatedB__5DCAEF64" ManuallyRouted="false" />
+        <AssociationConnector Association="KR_December_MikheevaModel.FK__GroupSubj__idGro__52593CB8" ManuallyRouted="false" />
+        <AssociationConnector Association="KR_December_MikheevaModel.FK__Students__idGrou__46E78A0C" ManuallyRouted="false" />
+        <AssociationConnector Association="KR_December_MikheevaModel.FK__GroupSubj__idSub__534D60F1" ManuallyRouted="false" />
+        <AssociationConnector Association="KR_December_MikheevaModel.FK__GroupSubj__idTea__5441852A" ManuallyRouted="false" />
+        <AssociationConnector Association="KR_December_MikheevaModel.FK__Users__idRole__3A81B327" ManuallyRouted="false" />
+        <AssociationConnector Association="KR_December_MikheevaModel.FK__Students__idUser__45F365D3" ManuallyRouted="false" />
+        <AssociationConnector Association="KR_December_MikheevaModel.FK__Teachers__idUser__4BAC3F29" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

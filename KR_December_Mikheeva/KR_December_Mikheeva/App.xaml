@@ -1,0 +1,11 @@
+﻿<Application x:Class="KR_December_Mikheeva.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:KR_December_Mikheeva"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <Style TargetType="Button">
+
+        </Style>
+    </Application.Resources>
+</Application>
